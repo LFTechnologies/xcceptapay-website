@@ -1,10 +1,12 @@
 "use client";
 import Link from "next/link";
-import { Menu, Wallet, Cpu } from "lucide-react";
+import { Menu, Wallet, Cpu, TruckIcon } from "lucide-react";
 import { useState } from "react";
 
 const links = [
   { href: "/", label: "Home" },
+  { href: "/business", label: "Our Business", icon: <TruckIcon className="size-4" /> },
+  { href: "/how-to-pay", label: "How to Pay" },
   { href: "/docs/architecture", label: "Architecture" },
   { href: "/grant", label: "Grant" },
   { href: "/milestones", label: "Milestones" },
